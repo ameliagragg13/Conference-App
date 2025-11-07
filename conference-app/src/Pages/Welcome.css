@@ -1,0 +1,80 @@
+.welcome-container {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: #F5F5EB;
+    justify-content: center;
+    display: flex;
+    width: 100%;
+    min-height: 60vh;
+    align-items: center;
+}
+body {
+  background-color: #F5F5EB;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+.welcome-card {
+    text-align: center;
+    padding: 60px 40px;
+    background-color: white;
+    border-radius: 20px;
+    max-width: 500px;
+    width: 100%;
+    height: 100%;
+}
+.welcome-title {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #0f1f14;
+    font-weight: 700;
+}
+.welcome-subtitle {
+  font-size: 1.2rem;
+  color: #5A7B65;
+  margin-bottom: 40px;
+  font-weight: 400;
+}
+
+.welcome-divider {
+  width: 60px;
+  height: 3px;
+  background-color: #7FA88E;
+  margin: 0 auto 40px;
+  border-radius: 2px;
+}
+
+.welcome-buttons {
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+}
+
+.welcome-link {
+  text-decoration: none;
+}
+
+.btn-login {
+  width: 100%;
+  padding: 16px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: white;
+  background-color: #3D7A52;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(61, 122, 82, 0.3);
+}
+
+.btn-login:hover {
+  background-color: #2D5F3F;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(61, 122, 82, 0.4);
+}
+
+.welcome-footer {
+  margin-top: 40px;
+  color: #8B9D8B;
+  font-size: 0.9rem;
+}

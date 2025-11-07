@@ -1,0 +1,102 @@
+body {
+  background-color: #F5F5EB;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+.login-container {
+  display: flex;
+  align-items: center; 
+  justify-content: center; 
+  background-color: #F5F5EB; 
+  font-family: system-ui, -apple-system, sans-serif;
+  width: 100%;
+  min-height: 60vh;
+}
+.login-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0f1f14;
+  margin-bottom: 20px;
+}
+.login-card {
+  max-width: 500px;
+  width: 90%;
+  margin: 0 auto;
+  padding: 60px 40px;
+  box-shadow: 0 4px 12px rgba(61, 122, 82, 0.1);
+    background-color: white;
+    border-radius: 20px;
+}
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.form-label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1b241e;
+}
+.form-input {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+.form-input:focus {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border-color 0.3s ease;
+}
+.btn-login-submit {
+    width: 100%;
+    padding: 16px 32px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: white;
+    background-color: #3D7A52;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(61, 122, 82, 0.3);
+}
+.btn-login-submit:hover {
+    background-color: #356b47;
+    box-shadow: 0 6px 16px rgba(53, 107, 71, 0.4);
+}
+.login-divider {
+    width: 60px;
+    height: 3px;
+    background-color: #7FA88E;
+    margin: 20px auto;
+    border-radius: 2px;
+}
+.login-signup-link {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 1rem;
+    color: #5A7B65;
+}
+.login-signup-link a {
+    color: #3D7A52;
+    text-decoration: none;
+    font-weight: 600;
+}
+.login-signup-link a:hover {
+    text-decoration: underline;
+}
+.error-message {
+    color: #D9534F;
+    font-size: 0.9rem;
+    margin-top: -10px;
+}

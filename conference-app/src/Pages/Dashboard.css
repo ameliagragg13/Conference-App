@@ -1,0 +1,302 @@
+.dashboard-container {
+    min-height: 100vh;
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: #F5F5EB;
+}
+
+.dashboard-header {
+    background-color: #2D5F3F;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.dashboard-user-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.dashboard-username {
+    font-size: 1.1rem;
+    font-weight: 500;
+    padding-left: 20px;
+}
+
+.btn-logout {
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-logout:hover {
+    background-color: white;
+    color: #2D5F3F;
+}
+
+.dashboard-content {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.dashboard-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+.btn-add-session {
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
+    background-color: #3D7A52;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(61, 122, 82, 0.3);
+}
+
+.btn-add-session:hover {
+    background-color: #2D5F3F;
+}
+
+.session-card {
+    background-color: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.session-card:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.session-card-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #0f1f14;
+    margin-bottom: 10px;
+}
+
+.session-card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.session-category {
+    display: inline-block;
+    padding: 6px 12px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: white;
+    background-color: #3D7A52;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.btn-view-details {
+    align-self: flex-start;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #2D5F3F;
+    background-color: transparent;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-view-details:hover {
+    background-color: #2D5F3F;
+    color: white;
+}
+
+.loading-message {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #5A7B65;
+    margin-top: 40px;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    backdrop-filter: blur(4px);
+}
+
+.modal-content {
+    background-color: white;
+    border-radius: 16px;
+    padding: 30px;
+    width: 90%;
+    max-width: 600px;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.modal-close-button {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: transparent;
+    border: none;
+    font-size: 1.5rem;
+    font-weight: 700;
+    cursor: pointer;
+    color: #5A7B65;
+}
+
+.modal-close-button:hover {
+    color: #2D5F3F;
+}
+
+.session-details {
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.session-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #0f1f14;
+}
+
+.session-time, .session-location {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: #5A7B65;
+}
+
+.session-description {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #3D7A52;
+    margin-bottom: 20px;
+}
+
+.edit-session-button, .delete-session-button {
+    margin-top: 15px;
+    margin-right: 10px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+    background-color: #dddddd;
+}
+
+.edit-session-button:hover, .delete-session-button:hover {
+    color: #0c0e0c;
+    background-color: #c7c7c7;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Edit Form Styles */
+.edit-session-form {
+    padding: 20px 0;
+}
+
+.form-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #0f1f14;
+    margin-bottom: 24px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #2D5F3F;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    transition: border-color 0.3s ease;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #3D7A52;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.btn-save-session,
+.btn-cancel-edit {
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+    background-color: #dddddd;
+}
+
+.btn-save-session:hover,
+.btn-cancel-edit:hover {
+    color: #0c0e0c;
+    background-color: #c7c7c7;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
